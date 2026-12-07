@@ -1,4 +1,4 @@
-# free-landscape-stock-v2
+# free-landscape-stock-v2（略称：FLS）
 
 > CC BY-NC 4.0ライセンスの元で使用できる風景写真素材集
 
